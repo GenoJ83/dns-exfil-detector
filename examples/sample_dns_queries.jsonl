@@ -1,0 +1,9 @@
+{"timestamp": "2026-12-20T10:00:01Z", "client_ip": "10.0.1.25", "qname": "www.example.com", "qtype": "A", "rcode": "NOERROR"}
+{"timestamp": "2026-12-20T10:01:00Z", "client_ip": "10.0.1.44", "qname": "4a7f9c1e8b2d5f0a9c3e7b1d4f8a2c6e.exfil.example", "qtype": "TXT", "rcode": "NOERROR"}
+{"timestamp": "2026-12-20T10:01:02Z", "client_ip": "10.0.1.44", "qname": "9d3b6a2f1e8c4b7a5d0e9f2c8a4b6d1e.exfil.example", "qtype": "TXT", "rcode": "NOERROR"}
+{"timestamp": "2026-12-20T10:01:04Z", "client_ip": "10.0.1.44", "qname": "7c2e5a9f3b8d1e4a6c0f8b2d5e9a3c7f.exfil.example", "qtype": "TXT", "rcode": "NOERROR"}
+{"timestamp": "2026-12-20T10:01:06Z", "client_ip": "10.0.1.44", "qname": "2f8a4c6e9b1d3f5a7c9e0b2d4f6a8c1e.exfil.example", "qtype": "TXT", "rcode": "NOERROR"}
+{"timestamp": "2026-12-20T10:02:00Z", "client_ip": "10.0.1.90", "qname": "xq9k2m1p.dga-one.example", "qtype": "A", "rcode": "NXDOMAIN"}
+{"timestamp": "2026-12-20T10:02:01Z", "client_ip": "10.0.1.90", "qname": "vz4p8n7r.dga-two.example", "qtype": "A", "rcode": "NXDOMAIN"}
+{"timestamp": "2026-12-20T10:02:02Z", "client_ip": "10.0.1.90", "qname": "km7w3q2z.dga-three.example", "qtype": "A", "rcode": "NXDOMAIN"}
+{"timestamp": "2026-12-20T10:02:03Z", "client_ip": "10.0.1.90", "qname": "jr5t9x6b.dga-four.example", "qtype": "A", "rcode": "NXDOMAIN"}
